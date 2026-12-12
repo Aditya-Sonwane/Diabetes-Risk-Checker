@@ -1,0 +1,73 @@
+{
+  "best_params": {
+    "model__l2_regularization": 0.0,
+    "model__learning_rate": 0.05,
+    "model__max_depth": 4,
+    "model__max_iter": 300
+  },
+  "cv_auc": 0.8294978447270678,
+  "test": {
+    "roc_auc": 0.8324114657601904,
+    "accuracy_at_0.5": 0.865468781369203,
+    "majority_class_accuracy": 0.8580807066854046,
+    "balanced_accuracy_flagged": 0.7472806405089012,
+    "recall_flagged": 0.8716933088131278,
+    "specificity_flagged": 0.6228679722046747,
+    "brier": 0.09723280245600886,
+    "logistic_regression_auc": 0.8234114183014505
+  },
+  "bands": {
+    "lower": {
+      "share_of_people": 0.5526801847018671,
+      "actual_diabetes_rate": 0.0329470739946965
+    },
+    "moderate": {
+      "share_of_people": 0.2387873920899418,
+      "actual_diabetes_rate": 0.1689927694635951
+    },
+    "higher": {
+      "share_of_people": 0.20853242320819113,
+      "actual_diabetes_rate": 0.3997304322711081
+    }
+  },
+  "auc_by_sex": {
+    "female": 0.8412495050823625,
+    "male": 0.8209815993938194
+  },
+  "rows": 249049,
+  "train_rows": 199239,
+  "test_rows": 49810,
+  "overall_rate": 0.14192387843356127,
+  "prevalence": {
+    "female|1": 0.0165,
+    "female|2": 0.0225,
+    "female|3": 0.0318,
+    "female|4": 0.0479,
+    "female|5": 0.0637,
+    "female|6": 0.084,
+    "female|7": 0.1127,
+    "female|8": 0.1315,
+    "female|9": 0.1659,
+    "female|10": 0.1871,
+    "female|11": 0.1989,
+    "female|12": 0.1998,
+    "female|13": 0.1695,
+    "male|1": 0.0112,
+    "male|2": 0.0142,
+    "male|3": 0.0244,
+    "male|4": 0.0431,
+    "male|5": 0.0683,
+    "male|6": 0.0958,
+    "male|7": 0.1277,
+    "male|8": 0.1528,
+    "male|9": 0.1887,
+    "male|10": 0.2342,
+    "male|11": 0.2563,
+    "male|12": 0.2468,
+    "male|13": 0.2212
+  },
+  "thresholds": {
+    "low": 0.1,
+    "high": 0.25
+  }
+}
